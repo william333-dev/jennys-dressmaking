@@ -46,6 +46,10 @@
   .btn svg{width:18px;height:18px}
   .btn-pink{background:var(--pink);color:#fff;box-shadow:0 14px 30px -16px rgba(214,36,143,.85)}
   .btn-pink:hover{background:var(--pink-deep);transform:translateY(-3px)}
+  .btn-wa{background:#25d366;color:#fff;box-shadow:0 14px 30px -16px rgba(37,211,102,.8)}
+  .btn-wa:hover{background:#1da851;transform:translateY(-3px)}
+  .wa-ic{width:66px;height:66px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;margin:0 auto 16px;box-shadow:0 12px 26px -14px rgba(37,211,102,.8)}
+  .wa-ic svg{width:36px;height:36px}
   .btn-line{background:transparent;color:var(--ink);border-color:var(--blush-2)}
   .btn-line:hover{border-color:var(--pink);color:var(--pink);transform:translateY(-3px)}
   .btn-ghost{background:transparent;color:var(--ink-deep);border-color:var(--pink-soft)}
@@ -283,7 +287,7 @@
       <a href="#services">Services</a>
       <a href="#reviews">Reviews</a>
       <a href="#contact">Contact</a>
-      <a href="#book" class="btn btn-pink">Book / Enquire</a>
+      <a href="#book" class="btn btn-pink">Message</a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -297,7 +301,10 @@
       <h1><span class="scr">Beautifully</span> made &amp; expertly altered.</h1>
       <p class="sub">Expert dressmaking, alterations and bridal wear in the heart of Whanganui. <b>Handmade with care, since 2006.</b></p>
       <div class="hero-cta">
-        <a href="#book" class="btn btn-pink">Book / Enquire</a>
+        <a href="https://wa.me/64221500297?text=Hi%20Jenny!%20I%20found%20your%20website%20and%20I%27d%20love%20to%20ask%20about" target="_blank" rel="noopener" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm6.2 14.13c-.26.73-1.54 1.44-2.11 1.49-.57.05-1.11.26-3.76-.79-3.18-1.26-5.2-4.51-5.36-4.72-.15-.21-1.28-1.7-1.28-3.25 0-1.54.81-2.31 1.1-2.62.29-.31.63-.39.84-.39l.59.01c.19.01.44-.07.69.54.26.63.87 2.18.95 2.34.08.16.13.34.03.55-.1.21-.15.34-.31.52-.16.18-.33.41-.47.55-.16.15-.32.32-.14.63.18.31.81 1.33 1.73 2.15 1.19 1.06 2.19 1.38 2.5 1.54.31.16.5.13.68-.08.19-.21.79-.92 1-1.23.21-.32.42-.26.71-.16.28.11 1.82.86 2.13 1.02.31.16.52.24.6.37.08.13.08.76-.18 1.49Z"/></svg>
+          Message on WhatsApp
+        </a>
         <a href="#gallery" class="btn btn-ghost">View the gallery</a>
       </div>
       <div class="hero-trust">
@@ -429,52 +436,35 @@
   </div>
 </section>
 
-<!-- ============ BOOK / ENQUIRY (KEY CTA) ============ -->
+<!-- ============ MESSAGE / WHATSAPP (KEY CTA) ============ -->
 <section class="book pad" id="book">
   <div class="wrap">
     <div class="shead center fade">
-      <span class="scr">Let's begin</span>
-      <h2>Book an appointment or <em>request a quote</em>.</h2>
-      <p>Tell me a little about what you need and I'll be in touch to talk it through — no obligation.</p>
+      <span class="scr">Let's chat</span>
+      <h2>Got a project in mind? <em>Message me</em>.</h2>
+      <p>Message Jenny directly on WhatsApp — she'll get back to you to talk it through. No forms, no waiting.</p>
     </div>
     <div class="book-grid">
       <div class="book-aside fade">
         <div class="point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h18M3 12h18M3 19h12"/></svg><div><b>Tell me what you need</b><span>Alterations, a new piece, bridal — whatever it is.</span></div></div>
-        <div class="point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v4M16 2v4M3 9h18M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg><div><b>Pick a drop-off day</b><span>Let me know when suits and I'll confirm a time.</span></div></div>
-        <div class="point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m5 13 4 4L19 7"/></svg><div><b>I'll be in touch</b><span>A friendly chat about your project &amp; a quote.</span></div></div>
-        <p class="or">Prefer to call or message? Phone <a href="tel:+64221500297">022 150 0297</a> or email <a href="mailto:jennysdressmaking@gmail.com">jennysdressmaking@gmail.com</a>.</p>
+        <div class="point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.4 8.4 0 0 1-11.7 7.7L3 21l1.9-6.1A8.4 8.4 0 1 1 21 11.5Z"/></svg><div><b>Send a quick message</b><span>One tap opens WhatsApp ready to go — just say hi.</span></div></div>
+        <div class="point"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m5 13 4 4L19 7"/></svg><div><b>I'll get back to you</b><span>A friendly chat about your project &amp; a quote.</span></div></div>
+        <p class="or">Prefer to call or email? Phone <a href="tel:+64221500297">022 150 0297</a> or email <a href="mailto:jennysdressmaking@gmail.com">jennysdressmaking@gmail.com</a>.</p>
       </div>
       <div class="fade">
-        <form class="form-card" id="bookForm" novalidate>
-          <h3>Request a quote</h3>
-          <p class="fl">I'll come back to you to talk it through.</p>
-          <div class="field-row">
-            <div class="field"><label for="bf-name">Name</label><input id="bf-name" name="name" type="text" autocomplete="name" required placeholder="Your name" /></div>
-            <div class="field"><label for="bf-phone">Phone</label><input id="bf-phone" name="phone" type="tel" autocomplete="tel" required placeholder="021…" /></div>
-          </div>
-          <div class="field-row">
-            <div class="field"><label for="bf-service">What can I help with?</label>
-              <select id="bf-service" name="service" required>
-                <option value="" disabled selected>Choose…</option>
-                <option>Alterations &amp; repairs</option><option>Bespoke dressmaking</option>
-                <option>Bridal &amp; formal</option><option>Tailoring / suit</option>
-                <option>Children's wear</option><option>Curtain hemming</option>
-                <option>Pattern-making</option><option>Something else</option>
-              </select>
-            </div>
-            <div class="field"><label for="bf-day">Preferred drop-off day</label><input id="bf-day" name="day" type="text" placeholder="e.g. Wed this week" /></div>
-          </div>
-          <div class="field"><label for="bf-desc">A little about it</label><textarea id="bf-desc" name="desc" placeholder="What's the garment, what needs doing, the date you need it by…"></textarea></div>
-          <button class="btn btn-pink" type="submit">Send my request</button>
-          <p class="micro">Demo enquiry form — in the live site this sends straight to Jenny. No details are stored here.</p>
-        </form>
-        <div class="form-card confirm" id="confirm">
-          <div class="ok"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m5 13 4 4L19 7"/></svg></div>
-          <h4>Thank you!</h4>
-          <p>Here's your request. In the live site this would land straight with Jenny — or call now to chat it through.</p>
-          <div class="sum" id="sum"></div>
-          <a href="tel:+64221500297" class="btn btn-pink" style="width:100%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> Call Jenny · 022 150 0297</a>
-          <p class="micro" style="margin-top:14px"><a href="#book" id="editAgain" style="color:var(--pink);border-bottom:1px solid var(--blush-2)">Edit my request</a></p>
+        <div class="form-card" style="text-align:center">
+          <div class="wa-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 1.67a8.2 8.2 0 0 1 5.84 2.42 8.2 8.2 0 0 1 2.42 5.83c0 4.54-3.7 8.24-8.25 8.24a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24Zm-4.5 4.9c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.62 0 1.55 1.13 3.04 1.28 3.25.16.21 2.18 3.46 5.36 4.72 2.65 1.05 3.19.84 3.76.79.57-.05 1.85-.76 2.11-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37-.31-.16-1.85-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-1 1.23-.18.21-.37.24-.68.08-.31-.16-1.31-.48-2.5-1.54-.92-.82-1.55-1.84-1.73-2.15-.18-.31-.02-.48.14-.63.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.69-1.71-.95-2.34-.25-.61-.5-.53-.69-.54l-.59-.01Z"/></svg></div>
+          <h3>Message Jenny on WhatsApp</h3>
+          <p class="fl">Tap below and WhatsApp opens with a message ready to send — just finish it off with what you're after.</p>
+          <a class="btn btn-wa" href="https://wa.me/64221500297?text=Hi%20Jenny!%20I%20found%20your%20website%20and%20I%27d%20love%20to%20ask%20about" target="_blank" rel="noopener" style="width:100%">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm6.2 14.13c-.26.73-1.54 1.44-2.11 1.49-.57.05-1.11.26-3.76-.79-3.18-1.26-5.2-4.51-5.36-4.72-.15-.21-1.28-1.7-1.28-3.25 0-1.54.81-2.31 1.1-2.62.29-.31.63-.39.84-.39l.59.01c.19.01.44-.07.69.54.26.63.87 2.18.95 2.34.08.16.13.34.03.55-.1.21-.15.34-.31.52-.16.18-.33.41-.47.55-.16.15-.32.32-.14.63.18.31.81 1.33 1.73 2.15 1.19 1.06 2.19 1.38 2.5 1.54.31.16.5.13.68-.08.19-.21.79-.92 1-1.23.21-.32.42-.26.71-.16.28.11 1.82.86 2.13 1.02.31.16.52.24.6.37.08.13.08.76-.18 1.49Z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="tel:+64221500297" style="width:100%;margin-top:12px;color:var(--ink-deep)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+            Or call · 022 150 0297
+          </a>
+          <p class="micro">Opens WhatsApp with a pre-filled message — in the live site it goes straight to Jenny's phone.</p>
         </div>
       </div>
     </div>
@@ -543,7 +533,7 @@
       <a href="#top" class="brand" aria-label="Jenny's Dressmaking">
         <span class="scr">Jenny's</span><span class="sub">Dressmaking</span>
       </a>
-      <nav class="fnav"><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#book">Book</a><a href="#contact">Contact</a></nav>
+      <nav class="fnav"><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#book">Message</a><a href="#contact">Contact</a></nav>
     </div>
     <div class="fbot">
       <small>57A Ridgway Street, Whanganui 4500 · 022 150 0297 · jennysdressmaking@gmail.com</small>
@@ -553,7 +543,7 @@
   </div>
 </footer>
 
-<div class="callbar"><a href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 2v4M16 2v4M3 9h18M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg><span>Book / Enquire</span></a></div>
+<div class="callbar"><a href="https://wa.me/64221500297?text=Hi%20Jenny!%20I%20found%20your%20website%20and%20I%27d%20love%20to%20ask%20about" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm6.2 14.13c-.26.73-1.54 1.44-2.11 1.49-.57.05-1.11.26-3.76-.79-3.18-1.26-5.2-4.51-5.36-4.72-.15-.21-1.28-1.7-1.28-3.25 0-1.54.81-2.31 1.1-2.62.29-.31.63-.39.84-.39l.59.01c.19.01.44-.07.69.54.26.63.87 2.18.95 2.34.08.16.13.34.03.55-.1.21-.15.34-.31.52-.16.18-.33.41-.47.55-.16.15-.32.32-.14.63.18.31.81 1.33 1.73 2.15 1.19 1.06 2.19 1.38 2.5 1.54.31.16.5.13.68-.08.19-.21.79-.92 1-1.23.21-.32.42-.26.71-.16.28.11 1.82.86 2.13 1.02.31.16.52.24.6.37.08.13.08.76-.18 1.49Z"/></svg><span>Message on WhatsApp</span></a></div>
 
 <script>
 (function(){
@@ -593,16 +583,6 @@
 
   var today = new Date().getDay();
   var row = document.querySelector('#hoursCard .row[data-day="'+today+'"]'); if(row) row.classList.add('today');
-
-  var form = document.getElementById('bookForm'), confirm = document.getElementById('confirm'), sum = document.getElementById('sum');
-  function esc(s){ return (s||'').replace(/[<>&]/g, function(m){ return {'<':'&lt;','>':'&gt;','&':'&amp;'}[m]; }); }
-  form.addEventListener('submit', function(e){
-    e.preventDefault(); if(!form.checkValidity()){ form.reportValidity(); return; }
-    var d = { Name:form.name.value.trim(), Phone:form.phone.value.trim(), Service:form.service.value, 'Drop-off':form.day.value.trim()||'Flexible', Details:form.desc.value.trim() };
-    var html=''; for(var k in d){ if(d[k]) html += '<div style="margin-bottom:4px"><b>'+k+':</b> '+esc(d[k])+'</div>'; }
-    sum.innerHTML = html; form.style.display='none'; confirm.classList.add('show'); confirm.scrollIntoView({behavior:'smooth',block:'center'});
-  });
-  document.getElementById('editAgain').addEventListener('click', function(e){ e.preventDefault(); confirm.classList.remove('show'); form.style.display=''; form.scrollIntoView({behavior:'smooth',block:'center'}); });
 
   var io = new IntersectionObserver(function(en){ en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:0.1, rootMargin:'0px 0px -6% 0px'});
   document.querySelectorAll('.fade').forEach(function(el){ io.observe(el); });
